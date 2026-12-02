@@ -10,18 +10,9 @@
 ---
 
 <div align="center">
-  <img
-    width="450"
-    src="https://SEU-PROJETO.vercel.app/api?username=Michel9406&show_icons=true&theme=holi&bg_color=000000&title_color=FFFF00&icon_color=FFFF00&cache_seconds=14400"
-    alt="GitHub Stats"
-  />
-  <img
-    width="340"
-    src="https://SEU-PROJETO.vercel.app/api/top-langs/?username=Michel9406&layout=compact&langs_count=7&theme=holi&bg_color=000000&title_color=FFFF00&cache_seconds=14400"
-    alt="Top Languages"
-  />
+  <img width="340" src="https://raw.githubusercontent.com/Michel9406/Michel9406/main/profile-summary-card-output/radical/3-stats.svg" alt="GitHub Stats" />
+  <img width="340" src="https://raw.githubusercontent.com/Michel9406/Michel9406/main/profile-summary-card-output/radical/2-most-commit-language.svg" alt="Top Languages" />
 </div>
-
 ---
 
 <div align="center">
