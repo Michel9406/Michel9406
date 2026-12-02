@@ -14,7 +14,10 @@
   <img width="340" src="https://raw.githubusercontent.com/Michel9406/Michel9406/main/profile-summary-card-output/radical/2-most-commit-language.svg" alt="Top Languages" />
 </div>
 ---
+<br/><br/>
+
 ### 🚀 Tecnologias & Ferramentas
+<br/><br/>
 
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=java,spring,angular,react,nodejs,html,css,js,ts,python,mysql,mongodb,docker,rabbitmq,aws,git,github,linux" />
