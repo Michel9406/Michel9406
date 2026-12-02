@@ -14,19 +14,14 @@
   <img width="340" src="https://raw.githubusercontent.com/Michel9406/Michel9406/main/profile-summary-card-output/radical/2-most-commit-language.svg" alt="Top Languages" />
 </div>
 ---
+### 🚀 Tecnologias & Ferramentas
 
-<div align="center">
   <a href="https://skillicons.dev">
-    <img
-      src="https://skillicons.dev/icons?i=java,spring,angular,react,nodejs,html,css,js,ts,python,mysql,mongodb,docker,rabbitmq,aws,git,github,linux&perline=9"
-      alt="Tecnologias"
-    />
+    <img src="https://skillicons.dev/icons?i=java,spring,angular,react,nodejs,html,css,js,ts,python,mysql,mongodb,docker,rabbitmq,aws,git,github,linux" />
   </a>
-  <br/><br/>
-  <img
-    src="https://img.shields.io/badge/AWS_Cloud_Practitioner-Certified-232f3e?style=for-the-badge&logo=amazonaws&logoColor=white"
-    alt="AWS Cloud Practitioner"
-  />
+ <br/><br/>
+
+  ![AWS Cloud Practitioner](https://img.shields.io/badge/AWS_Cloud_Practitioner-Certified-232f3e?style=for-the-badge&logo=amazonaws&logoColor=white)
 </div>
 
 ---
