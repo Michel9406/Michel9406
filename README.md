@@ -5,7 +5,7 @@
   />
 </h1>
 
-<h2 align="center">💻👨🏾‍🎓 Cursando Análise e Desenvolvimento de Sistemas</h2>
+<h2 align="center">💻👨🏾‍🎓 Formado Análise e Desenvolvimento de Sistemas</h2>
 
 ---
 
@@ -23,8 +23,6 @@
 </div>
 
 ---
-
-### 🚀 Tecnologias & Ferramentas
 
 <div align="center">
   <a href="https://skillicons.dev">
